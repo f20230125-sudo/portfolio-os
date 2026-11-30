@@ -1,5 +1,9 @@
 {
   "repos": {
+    "guard-desk": {
+      "fingerprint": "31054857dfa07193430bc56aba3fffb451648dde|Agents that watch dependency advisories for my repositories, decide whether I am really affected, test the fix, and open a PR only after I approve.|https://guard-desk-api.vercel.app||v3",
+      "id": "guard-desk"
+    },
     "intern-radar": {
       "fingerprint": "b352bb509f427e8e6c1d4b667fe4edf6eb735f7d|Student roles at UAE employers, read every hour from the employers' own career systems.|https://intern-radar-lake.vercel.app||v3",
       "id": "intern-radar"

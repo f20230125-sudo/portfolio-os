@@ -7,6 +7,57 @@ import type { Project } from "./schema";
 
 export const githubProjects: Project[] = [
   {
+    "id": "guard-desk",
+    "name": "Guard Desk",
+    "aliases": [],
+    "kind": "recent",
+    "tagline": "Five AI agents keep my GitHub repositories safe from vulnerable dependencies, and nothing reaches GitHub without my approval.",
+    "pitch": "Live: (the desk) · API: Built for THA-3 of BITS F471, Introduction to Large Language Models (individual work). For the evaluator, the site's Brief** page maps every requirement of the assignment to where it can be seen working. A dependency scanner (Dependabot, OSV-Scanner, Trivy) flags a repository whenever an installed version falls inside an advisory's affected range.",
+    "facts": [
+      "Written mainly in Python: 51% of the code, by GitHub's count.",
+      "Public on GitHub since November 2026."
+    ],
+    "decisions": [],
+    "limits": [
+      "Reachability is judged by reading code, not by building a call graph; dynamic imports and reflection can hide a path.",
+      "CI verification runs the project's own commands; a project without tests is verified only as far as installing and building.",
+      "Free-tier quotas (Gemini: 500 requests a day per model) limit how many cases are analysed per day."
+    ],
+    "stack": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "FastAPI",
+      "SQLite"
+    ],
+    "tags": [],
+    "code": "https://github.com/f20230125-sudo/guard-desk",
+    "live": {
+      "url": "https://guard-desk-api.vercel.app",
+      "frameable": false
+    },
+    "shots": [
+      {
+        "src": "/media/guard-desk/overview.webp",
+        "alt": "The first screen of Guard Desk's live site, as it looked when this entry was made on 30 November 2026."
+      }
+    ],
+    "icon": {
+      "glyph": "Bot",
+      "from": "#0f766e",
+      "to": "#2dd4bf"
+    },
+    "updated": "2026-11",
+    "asOf": "2026-11-30",
+    "sources": [
+      "github",
+      "readme"
+    ]
+  },
+  {
     "id": "rate-truth",
     "name": "Rate Truth",
     "aliases": [],
