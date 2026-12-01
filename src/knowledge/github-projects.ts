@@ -14,7 +14,7 @@ export const githubProjects: Project[] = [
     "tagline": "Five AI agents keep my GitHub repositories safe from vulnerable dependencies, and nothing reaches GitHub without my approval.",
     "pitch": "Live: (the desk) · API: Built for THA-3 of BITS F471, Introduction to Large Language Models (individual work). For the evaluator, the site's Brief** page maps every requirement of the assignment to where it can be seen working. A dependency scanner (Dependabot, OSV-Scanner, Trivy) flags a repository whenever an installed version falls inside an advisory's affected range.",
     "facts": [
-      "Written mainly in Python: 51% of the code, by GitHub's count.",
+      "Written mainly in Python: 48% of the code, by GitHub's count.",
       "Public on GitHub since November 2026."
     ],
     "decisions": [],
@@ -50,8 +50,8 @@ export const githubProjects: Project[] = [
       "from": "#0f766e",
       "to": "#2dd4bf"
     },
-    "updated": "2026-11",
-    "asOf": "2026-11-30",
+    "updated": "2026-12",
+    "asOf": "2026-12-01",
     "sources": [
       "github",
       "readme"
