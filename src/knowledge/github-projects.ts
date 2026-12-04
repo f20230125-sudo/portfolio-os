@@ -14,19 +14,23 @@ export const githubProjects: Project[] = [
     "tagline": "Five AI agents keep my GitHub repositories safe from vulnerable dependencies, and nothing reaches GitHub without my approval.",
     "pitch": "Live: (the desk) · API: Built for THA-3 of BITS F471, Introduction to Large Language Models (individual work). For the evaluator, the site's Brief** page maps every requirement of the assignment to where it can be seen working. A dependency scanner (Dependabot, OSV-Scanner, Trivy) flags a repository whenever an installed version falls inside an advisory's affected range.",
     "facts": [
-      "Written mainly in Python: 48% of the code, by GitHub's count.",
+      "Written mainly in Python: 53% of the code, by GitHub's count.",
       "Public on GitHub since November 2026."
     ],
-    "decisions": [],
+    "decisions": [
+      "Quota governor: today's calls per model are counted from the call log; 80 are kept for the scheduled watch, and visitor-started runs and Talk are refused politely once only the reserve is left. A benchmark run stops before it reaches the reserve.",
+      "Operations: /api/health reports the database, the last scheduled check, today's model budget and a degraded flag with the reasons; step-by-step events and model-call records older than 30 days are deleted after each scheduled check (run summaries, cases and…"
+    ],
     "limits": [
-      "Reachability is judged by reading code, not by building a call graph; dynamic imports and reflection can hide a path.",
+      "Only Go has a real call graph (govulncheck), and a call path is not proof the code runs. For Python, JavaScript and Java, reachability follows imports and entry points; dynamic imports and reflection can hide a path.",
+      "Java projects can be analysed but not yet fixed: Mend's release lookups cover npm, PyPI and Go.",
       "CI verification runs the project's own commands; a project without tests is verified only as far as installing and building.",
       "Free-tier quotas (Gemini: 500 requests a day per model) limit how many cases are analysed per day."
     ],
     "stack": [
       "Python",
       "TypeScript",
-      "JavaScript",
+      "HTML",
       "Next.js",
       "React",
       "Tailwind CSS",
@@ -36,13 +40,13 @@ export const githubProjects: Project[] = [
     "tags": [],
     "code": "https://github.com/f20230125-sudo/guard-desk",
     "live": {
-      "url": "https://guard-desk-api.vercel.app",
+      "url": "https://guard-desk.vercel.app",
       "frameable": false
     },
     "shots": [
       {
         "src": "/media/guard-desk/overview.webp",
-        "alt": "The first screen of Guard Desk's live site, as it looked when this entry was made on 30 November 2026."
+        "alt": "The first screen of Guard Desk's live site, as it looked when this entry was made on 4 December 2026."
       }
     ],
     "icon": {
@@ -51,7 +55,7 @@ export const githubProjects: Project[] = [
       "to": "#2dd4bf"
     },
     "updated": "2026-12",
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-04",
     "sources": [
       "github",
       "readme"

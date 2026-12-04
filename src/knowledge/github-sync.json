@@ -1,7 +1,7 @@
 {
   "repos": {
     "guard-desk": {
-      "fingerprint": "ba993cd55c8e5301190a7cf00f40cc8a034b39e7|Agents that watch dependency advisories for my repositories, decide whether I am really affected, test the fix, and open a PR only after I approve.|https://guard-desk-api.vercel.app||v3",
+      "fingerprint": "0dfeac9addd4f7f411995b2e6b9c926f62a50f3e|Agents that watch dependency advisories for my repositories, decide whether I am really affected, test the fix, and open a PR only after I approve.|https://guard-desk.vercel.app||v3",
       "id": "guard-desk"
     },
     "intern-radar": {
