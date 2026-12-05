@@ -30,7 +30,7 @@ export const githubProjects: Project[] = [
     "stack": [
       "Python",
       "TypeScript",
-      "HTML",
+      "JavaScript",
       "Next.js",
       "React",
       "Tailwind CSS",
@@ -55,7 +55,7 @@ export const githubProjects: Project[] = [
       "to": "#2dd4bf"
     },
     "updated": "2026-12",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "sources": [
       "github",
       "readme"
