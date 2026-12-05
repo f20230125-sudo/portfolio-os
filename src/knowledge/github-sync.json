@@ -1,12 +1,16 @@
 {
   "repos": {
     "guard-desk": {
-      "fingerprint": "44b4181acc8da53970743e49073e5767ecd02f70|Agents that watch dependency advisories for my repositories, decide whether I am really affected, test the fix, and open a PR only after I approve.|https://guard-desk.vercel.app||v3",
+      "fingerprint": "dc2b3a26f3e72b5ed29ada87e3a9545a389b92b6|Agents that watch dependency advisories for my repositories, decide whether I am really affected, test the fix, and open a PR only after I approve.|https://guard-desk.vercel.app||v3",
       "id": "guard-desk"
     },
     "intern-radar": {
       "fingerprint": "b352bb509f427e8e6c1d4b667fe4edf6eb735f7d|Student roles at UAE employers, read every hour from the employers' own career systems.|https://intern-radar-lake.vercel.app||v3",
       "id": "intern-radar"
+    },
+    "production-planning-sensitivity-dashboard": {
+      "fingerprint": "31b6c7759a5c54b2aeb46cc714db69246ded8b13|MATH F212 Optimization, Project 26: production-planning LP solved with a two-phase simplex written from scratch, with sensitivity analysis and an interactive what-if dashboard.|||v3",
+      "id": "production-planning-sensitivity-dashboard"
     },
     "rate-truth": {
       "fingerprint": "f82e14a315694b1d16d21857ce8d3dd0ddf20b47|MCP gateway for Dubai hotels: shopper tools (search, itemised all-in prices, availability, RAG) and Google Hotels partner side (feeds valid against Google's XSDs, price-accuracy audit). Synthetic rates on real OSM hotels.|||v3",

@@ -7,6 +7,41 @@ import type { Project } from "./schema";
 
 export const githubProjects: Project[] = [
   {
+    "id": "production-planning-sensitivity-dashboard",
+    "name": "Production Planning Sensitivity Dashboard",
+    "aliases": [],
+    "kind": "recent",
+    "tagline": "Group: Mohammad Uzair Khan (2023A7PS0125U) and Tanay Sinha (2023A7PS0308U).",
+    "pitch": "Due on the LMS by Tuesday 8 December 2026, 11:59 PM, including the presentation. A four-product furniture workshop is modelled as an LP. It is solved with a two-phase simplex method written from scratch in exact fractions, with sensitivity analysis, the dual, and branch and bound. An offline HTML dashboard re-solves the model whenever an input changes.",
+    "facts": [
+      "LP optimum: 50.43 chairs, 31.74 tables, 23.70 bookshelves, 5 desks. Profit AED 14,239.13 per week.",
+      "Whole-unit optimum (branch and bound, 81 nodes): 56, 30, 23, 5. Profit AED 14,228.",
+      "Bottleneck: carpentry, with a shadow price of 37.83 AED/h, valid from 217.5 to 303.75 h. Finishing (8.91) and wood (1.39) also bind. Machine time has 47.5 h idle.",
+      "The desk contract costs 16.52 AED per required desk.",
+      "Written mainly in HTML: 73% of the code, by GitHub's count."
+    ],
+    "decisions": [],
+    "limits": [],
+    "stack": [
+      "HTML",
+      "Python"
+    ],
+    "tags": [],
+    "code": "https://github.com/f20230125-sudo/production-planning-sensitivity-dashboard",
+    "shots": [],
+    "icon": {
+      "glyph": "ChartLine",
+      "from": "#b45309",
+      "to": "#fbbf24"
+    },
+    "updated": "2026-12",
+    "asOf": "2026-12-05",
+    "sources": [
+      "github",
+      "readme"
+    ]
+  },
+  {
     "id": "guard-desk",
     "name": "Guard Desk",
     "aliases": [],
