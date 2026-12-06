@@ -9,7 +9,7 @@
       "id": "intern-radar"
     },
     "production-planning-sensitivity-dashboard": {
-      "fingerprint": "31b6c7759a5c54b2aeb46cc714db69246ded8b13|MATH F212 Optimization, Project 26: production-planning LP solved with a two-phase simplex written from scratch, with sensitivity analysis and an interactive what-if dashboard.|||v3",
+      "fingerprint": "c21d07cbdf5db512fa39d68e301dfb3022ba1cbb|MATH F212 Optimization, Project 26: production-planning LP solved with a two-phase simplex written from scratch, with sensitivity analysis and an interactive what-if dashboard.|https://production-planning-sensitivity.vercel.app||v3",
       "id": "production-planning-sensitivity-dashboard"
     },
     "rate-truth": {
